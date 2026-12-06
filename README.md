@@ -2,7 +2,7 @@
 
 > Lista curada de herramientas, cursos, modelos, datasets y comunidades de inteligencia artificial **en español o útiles para hispanohablantes**.
 
-**165 recursos**, gratuitos o de código abierto (las excepciones de licencia van marcadas con ⚠️), con enlaces comprobados el 1 de noviembre de 2026. Un flujo de GitHub Actions revisa los enlaces cada semana.
+**166 recursos**, gratuitos o de código abierto (las excepciones de licencia van marcadas con ⚠️), con enlaces comprobados el 1 de noviembre de 2026. Un flujo de GitHub Actions revisa los enlaces cada semana.
 
 ¿No sabes por dónde empezar? Mira [`ejemplos/clientes/`](ejemplos/clientes/): 4 perfiles ficticios (pintor, restaurante, maestra, freelancer) con su ruta recomendada.
 
@@ -18,6 +18,7 @@
 - [🎨 Imagen](#-imagen)
 - [📏 Evaluación y rankings](#-evaluación-y-rankings)
 - [🗂️ Datasets en español](#-datasets-en-español)
+- [🦾 Robótica e IA corporizada](#-robótica-e-ia-corporizada)
 - [👥 Comunidades y eventos](#-comunidades-y-eventos)
 - [Ejemplos de uso](#ejemplos-de-uso)
 - [Contribuir](#contribuir)
@@ -211,6 +212,10 @@
 - [FLORES](https://huggingface.co/datasets/facebook/flores) — Dataset multilingüe de Meta (~1,2 M filas).
 - [Catalan Textual Corpus](https://huggingface.co/datasets/projecte-aina/catalan_textual_corpus) — Corpus de texto en catalán de Projecte Aina.
 - [Wikipedia (Wikimedia)](https://huggingface.co/datasets/wikimedia/wikipedia) — Dataset de texto de Wikipedia en múltiples idiomas.
+
+## 🦾 Robótica e IA corporizada
+
+- [LookForBot](https://lookforbot.com/) — Directorio gratuito en español de robots humanoides, fabricantes y recursos técnicos, con configuraciones y enlaces a las fuentes.
 
 ## 👥 Comunidades y eventos
 
